@@ -1,0 +1,8 @@
+# Local editor/workspace state
+.obsidian/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
